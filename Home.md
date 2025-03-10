@@ -1,1 +1,1 @@
-Welcome to the nosql1h25-parking wiki!
+[Link Text](Макет-и-сценарий-использования)
